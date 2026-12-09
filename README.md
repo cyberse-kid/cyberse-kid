@@ -46,6 +46,9 @@ const nicolas = {
 **Backend & Datos**<br/>
 <img src="https://skillicons.dev/icons?i=python,django,postgres,mongodb" />
 
+**Móvil**<br/>
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio" />
+
 **IA, escritorio & DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=rust,opencv,git,github,githubactions,azure" />
 
