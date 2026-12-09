@@ -62,6 +62,7 @@ const nicolas = {
 |---|---|---|
 | 🎬 **[Stream Clipper](https://github.com/cyberse-kid/stream-clipper)** | App de escritorio que detecta y extrae clips de streams automáticamente con IA. | `Rust` `egui` `ffmpeg` `Whisper` |
 | 🤖 **[Backup Secretary](https://cyberse-kid.github.io/landing-page/proyecto/backup-secretary)** | Chatbot de ventas para WhatsApp: responde con IA, entiende notas de voz y detecta leads. | `Django REST` `Groq` `MongoDB` `Azure` |
+| 📱 **[Backup Secretary · App Android](https://github.com/cyberse-kid/BackupSecretary)** | App móvil del chatbot: muestra los leads, avisa con notificaciones push y se conecta con WhatsApp. | `Kotlin` `Retrofit` `Firebase` `Coroutines` |
 | 🧑‍💼 **[SmartIRecruit](https://cyberse-kid.github.io/landing-page/proyecto/smartrecruit)** | Plataforma de reclutamiento con análisis de CVs por LLM y visión por computadora. | `React` `Django` `DeepFace` `OpenCV` |
 | 📊 **[Gestión Tributaria · NUAM](https://cyberse-kid.github.io/landing-page/proyecto/gestion-tributaria)** | Sistema web de gestión tributaria con CRUD completo. | `Angular` `Django` `Python` |
 | 🌐 **[Portafolio](https://github.com/cyberse-kid/landing-page)** | Mi landing page personal con documentación de cada proyecto. | `Angular 21` `TypeScript` |
