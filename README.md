@@ -25,7 +25,7 @@ const nicolas = {
   backend:   ["Python", "Django", "Django REST"],
   frontend:  ["Angular", "React", "TypeScript"],
   extra:     ["Rust", "IA aplicada"],
-  ahora:     "Último push: backup-secretary 🚀",
+  ahora:     "Último push: NutrIA 🚀",
   cafe:      Infinity,
 };
 ```
